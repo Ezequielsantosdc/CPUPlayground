@@ -35,6 +35,8 @@ npm test
 npm run build
 ```
 
+O repositório também executa esses dois comandos automaticamente em cada push para `main` e em pull requests, via GitHub Actions.
+
 ## Modelo mental
 
 A CPU usa `pc` como índice da próxima instrução do programa. A cada ciclo, as instruções presentes nos estágios avançam, enquanto uma dependência pode segurar o Decode e inserir uma bolha no Execute. Com forwarding ligado, dependências de ALU são marcadas como bypass; loads ainda podem exigir um ciclo de espera, refletindo o clássico load-use hazard.
