@@ -37,6 +37,14 @@ npm run build
 
 O repositório também executa esses dois comandos automaticamente em cada push para `main` e em pull requests, via GitHub Actions.
 
+## Publicação no GitHub Pages
+
+O workflow `Deploy CPU Playground to GitHub Pages` testa, compila e publica automaticamente o diretório `dist/` a cada push na branch `main`. Depois da primeira execução bem-sucedida, o site fica disponível em:
+
+<https://ezequielsantosdc.github.io/CPUPlayground/>
+
+O deploy pode ser iniciado manualmente pela aba **Actions** usando **Run workflow**.
+
 ## Modelo mental
 
 A CPU usa `pc` como índice da próxima instrução do programa. A cada ciclo, as instruções presentes nos estágios avançam, enquanto uma dependência pode segurar o Decode e inserir uma bolha no Execute. Com forwarding ligado, dependências de ALU são marcadas como bypass; loads ainda podem exigir um ciclo de espera, refletindo o clássico load-use hazard.
